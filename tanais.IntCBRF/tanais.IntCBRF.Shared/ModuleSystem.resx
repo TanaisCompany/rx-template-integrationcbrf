@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="DisplayName" xml:space="preserve">
-    <value>Integration with CB RF</value>
+    <value>Integration with the Central Bank of Russia’s currency service</value>
   </data>
   <data name="CoverTitle" xml:space="preserve">
     <value>Integration with CB RF</value>
