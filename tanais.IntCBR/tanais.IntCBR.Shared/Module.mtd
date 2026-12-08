@@ -32,9 +32,11 @@
   "IsolatedAssemblyName": "Tanais.IntCBR.Isolated",
   "IsolatedNamespace": "Tanais.IntCBR.Isolated",
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "Tanais",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Tanais.IntCBR",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Tanais.IntCBR.Server",
   "ServerNamespace": "Tanais.IntCBR.Server",
   "SharedAssemblyName": "Tanais.IntCBR.Shared",
@@ -45,7 +47,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",

@@ -71,7 +71,7 @@
     <value>Синхронизация банков</value>
   </data>
   <data name="DisplayName" xml:space="preserve">
-    <value>Интеграция с ЦБ РФ</value>
+    <value>Интеграция с сервисом валют ЦБ РФ</value>
   </data>
   <data name="CoverAction_CBRFSettings" xml:space="preserve">
     <value>Настройки модуля</value>
